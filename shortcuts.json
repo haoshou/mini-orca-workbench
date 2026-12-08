@@ -1,0 +1,12 @@
+{
+  "groups": ["常用排查", "Git / 构建", "ACP 快捷"],
+  "shortcuts": [
+    {"id":"sys-info","group":"常用排查","title":"系统信息","desc":"查看 Python 与平台版本","command":"python3 --version && uname -a","windows_command":"python --version && ver","target":"new_terminal","danger":false},
+    {"id":"list-files","group":"常用排查","title":"列出当前目录","desc":"只读检查工作区文件","command":"ls -la","windows_command":"dir","target":"active_terminal","danger":false},
+    {"id":"git-status","group":"Git / 构建","title":"Git 状态","desc":"查看当前变更，不执行写入","command":"git status --short","windows_command":"git status --short","target":"active_terminal","danger":false},
+    {"id":"python-smoke","group":"Git / 构建","title":"Python 冒烟","desc":"打印运行时版本","command":"python3 -c 'import sys; print(sys.version)'","windows_command":"python -c \"import sys; print(sys.version)\"","target":"new_terminal","danger":false},
+    {"id":"acp-check","group":"ACP 快捷","title":"检查 Mock ACP","desc":"执行本地 ACP 握手自检","command":"python3 check_acp.py --cmd \"python3 mock_acp_agent.py\"","windows_command":"python check_acp.py --cmd \"python mock_acp_agent.py\"","target":"new_terminal","danger":false},
+    {"id":"dry-run-clean","group":"常用排查","title":"清理预览（Dry-run）","desc":"仅显示安全提示，不删除文件；演示危险确认","command":"python3 -c 'print(\"DRY RUN: no files changed\")'","windows_command":"python -c \"print('DRY RUN: no files changed')\"","target":"new_terminal","danger":true},
+    {"id":"git-clean-preview","group":"Git / 构建","title":"Git 清理预览","desc":"只读显示清理命令预览，不实际执行","command":"git clean -nd","windows_command":"git clean -nd","target":"active_terminal","danger":true}
+  ]
+}
